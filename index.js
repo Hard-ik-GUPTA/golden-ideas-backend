@@ -19,7 +19,13 @@ const app = express();
 // CORS Configuration
 const corsOptions = {
   origin: function (origin, callback) {
-    const allowedOrigins = ['http://localhost:3001', 'http://192.168.1.2:3001', 'https://goldenideas.co.in'];
+    const allowedOrigins = [
+      'http://localhost:3001',
+      'http://192.168.1.2:3001',
+      'https://goldenideas.co.in',
+      'https://goldenideas-aeq296.web.app',
+      'https://goldenideas-aeq296.firebaseapp.com',
+    ];
     const isLanOrigin = /^http:\/\/192\.168\.\d{1,3}\.\d{1,3}:3001$/.test(origin);
 
     if (!origin || allowedOrigins.includes(origin) || isLanOrigin) {
